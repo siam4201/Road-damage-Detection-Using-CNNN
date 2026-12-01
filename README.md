@@ -18,6 +18,8 @@ Supervised deep learning semantic segmentation for road pavement crack detection
 
 ## Demo
 
+<img width="800" height="450" alt="demo-ezgif com-cut" src="https://github.com/user-attachments/assets/4dd9cd2d-28e5-48cc-8e50-342d368f690f" />
+
 https://youtu.be/cp4fkJ68-w0 
 
 ---
