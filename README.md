@@ -14,6 +14,14 @@ Supervised deep learning semantic segmentation for road pavement crack detection
 
 ---
 
+---
+
+## Demo
+
+https://youtu.be/cp4fkJ68-w0 
+
+---
+
 ## Quick Start
 
 ### 1. Install Dependencies
